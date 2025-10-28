@@ -1,0 +1,410 @@
+[
+  {
+    "id": "c101",
+    "title": "JavaScript Fundamentals: The Complete Guide",
+    "description": "Master JavaScript from the ground up, from variables and functions to asynchronous programming and the DOM.",
+    "category": "Development",
+    "difficulty": "Beginner",
+    "instructor": "Jane Doe",
+    "thumbnail": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzNjA3fDB8MXxzZWFyY2h8Mnx8amF2YXNjcmlwdCUyMGNvZGV8ZW58MHx8fHwxNzE5MjY1NDAyfDA&ixlib=rb-4.0.3&q=80&w=400",
+    "modules": [
+      {
+        "moduleId": "m1",
+        "title": "Module 1: Introduction to JavaScript",
+        "lessons": [
+          { "lessonId": "l1-1", "title": "What is JavaScript?", "duration": 10, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l1-2", "title": "Setting up Your Environment", "duration": 15, "type": "reading" },
+          { "lessonId": "l1-3", "title": "Variables (var, let, const)", "duration": 20, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l1-4", "title": "Data Types", "duration": 18, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l1-5", "title": "Basic Operators", "duration": 12, "type": "reading" },
+          { "lessonId": "l1-6", "title": "Quiz: Module 1", "duration": 10, "type": "quiz" }
+        ]
+      },
+      {
+        "moduleId": "m2",
+        "title": "Module 2: Functions and Scope",
+        "lessons": [
+          { "lessonId": "l2-1", "title": "Declaring Functions", "duration": 22, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l2-2", "title": "Function Expressions vs. Declarations", "duration": 15, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l2-3", "title": "Arrow Functions", "duration": 18, "type": "reading" },
+          { "lessonId": "l2-4", "title": "Scope and Closure", "duration": 25, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l2-5", "title": "Project: Build a Calculator", "duration": 45, "type": "project" }
+        ]
+      },
+      {
+        "moduleId": "m3",
+        "title": "Module 3: The Document Object Model (DOM)",
+        "lessons": [
+          { "lessonId": "l3-1", "title": "What is the DOM?", "duration": 15, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l3-2", "title": "Selecting Elements", "duration": 20, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l3-3", "title": "Manipulating Elements", "duration": 25, "type": "reading" },
+          { "lessonId": "l3-4", "title": "Event Handling", "duration": 30, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l3-5", "title": "Event Bubbling and Capturing", "duration": 20, "type": "video", "videoId": "jGwO_UgTS7I" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c102",
+    "title": "Advanced Python Programming",
+    "description": "Dive deep into Python with decorators, generators, metaclasses, and concurrent programming.",
+    "category": "Development",
+    "difficulty": "Advanced",
+    "instructor": "John Smith",
+    "thumbnail": "https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzNjA3fDB8MXxzZWFyY2h8NHx8cHl0aG9uJTIwY29kZXxlbnwwfHx8fDE3MTkyNjU0MzJ8MA&ixlib=rb-4.0.3&q=80&w=400",
+    "modules": [
+      {
+        "moduleId": "m1",
+        "title": "Module 1: Pythonic Structures",
+        "lessons": [
+          { "lessonId": "l1-1", "title": "List Comprehensions", "duration": 20, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l1-2", "title": "Generators and Iterators", "duration": 25, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l1-3", "title": "Decorators", "duration": 30, "type": "reading" },
+          { "lessonId": "l1-4", "title": "Context Managers", "duration": 20, "type": "video", "videoId": "jGwO_UgTS7I" }
+        ]
+      },
+      {
+        "moduleId": "m2",
+        "title": "Module 2: Object-Oriented Deep Dive",
+        "lessons": [
+          { "lessonId": "l2-1", "title": "Metaclasses", "duration": 35, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l2-2", "title": "Understanding __slots__", "duration": 15, "type": "reading" },
+          { "lessonId": "l2-3", "title": "Descriptors", "duration": 30, "type": "video", "videoId": "jGwO_UgTS7I" }
+        ]
+      },
+      {
+        "moduleId": "m3",
+        "title": "Module 3: Concurrency",
+        "lessons": [
+          { "lessonId": "l3-1", "title": "Threading vs. Multiprocessing", "duration": 25, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l3-2", "title": "AsyncIO Basics", "duration": 30, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l3-3", "title": "Async/Await", "duration": 35, "type": "reading" },
+          { "lessonId": "l3-4", "title": "Project: Concurrent Web Scraper", "duration": 60, "type": "project" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c103",
+    "title": "Modern React with Hooks",
+    "description": "Build powerful, fast, and scalable web applications using React, from components to advanced state management.",
+    "category": "Development",
+    "difficulty": "Intermediate",
+    "instructor": "Sarah Lee",
+    "thumbnail": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzNjA3fDB8MXxzZWFyY2h8Mnx8cmVhY3QlMjBqc3xlbnwwfHx8fDE3MTkyNjU0NTB8MA&ixlib=rb-4.0.3&q=80&w=400",
+    "modules": [
+      {
+        "moduleId": "m1",
+        "title": "Module 1: React Fundamentals",
+        "lessons": [
+          { "lessonId": "l1-1", "title": "What is React?", "duration": 10, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l1-2", "title": "JSX Explained", "duration": 15, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l1-3", "title": "Components and Props", "duration": 25, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l1-4", "title": "State and Lifecycle", "duration": 20, "type": "reading" }
+        ]
+      },
+      {
+        "moduleId": "m2",
+        "title": "Module 2: Hooks Deep Dive",
+        "lessons": [
+          { "lessonId": "l2-1", "title": "useState", "duration": 20, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l2-2", "title": "useEffect", "duration": 25, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l2-3", "title": "useContext", "duration": 20, "type": "reading" },
+          { "lessonId": "l2-4", "title": "useReducer", "duration": 25, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l2-5", "title": "Custom Hooks", "duration": 30, "type": "video", "videoId": "jGwO_UgTS7I" }
+        ]
+      },
+      {
+        "moduleId": "m3",
+        "title": "Module 3: Advanced React",
+        "lessons": [
+          { "lessonId": "l3-1", "title": "React Router", "duration": 30, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l3-2", "title": "State Management (Zustand)", "duration": 25, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l3-3", "title": "Performance Optimization", "duration": 20, "type": "reading" },
+          { "lessonId": "l3-4", "title": "Project: Build a Blog", "duration": 90, "type": "project" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c104",
+    "title": "UX Design Principles for Developers",
+    "description": "Learn the fundamentals of User Experience (UX) design to build more intuitive and user-friendly applications.",
+    "category": "Design",
+    "difficulty": "Beginner",
+    "instructor": "Emily White",
+    "thumbnail": "https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzNjA3fDB8MXxzZWFyY2h8Nnx8dXglMjBkZXNpZ258ZW58MHx8fHwxNzE5MjY1NDcxfDA&ixlib=rb-4.0.3&q=80&w=400",
+    "modules": [
+      {
+        "moduleId": "m1",
+        "title": "Module 1: Core Principles of UX",
+        "lessons": [
+          { "lessonId": "l1-1", "title": "What is UX vs. UI?", "duration": 15, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l1-2", "title": "User-Centered Design", "duration": 20, "type": "reading" },
+          { "lessonId": "l1-3", "title": "User Personas", "duration": 25, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l1-4", "title": "User Journey Mapping", "duration": 30, "type": "video", "videoId": "jGwO_UgTS7I" }
+        ]
+      },
+      {
+        "moduleId": "m2",
+        "title": "Module 2: Interaction Design",
+        "lessons": [
+          { "lessonId": "l2-1", "title": "Affordances and Signifiers", "duration": 20, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l2-2", "title": "Feedback and Feedforward", "duration": 15, "type": "reading" },
+          { "lessonId": "l2-3", "title": "Wireframing", "duration": 30, "type": "project" },
+          { "lessonId": "l2-4", "title": "Prototyping (Low vs. High Fidelity)", "duration": 25, "type": "video", "videoId": "jGwO_UgTS7I" }
+        ]
+      },
+      {
+        "moduleId": "m3",
+        "title": "Module 3: Usability",
+        "lessons": [
+          { "lessonId": "l3-1", "title": "Heuristic Evaluation", "duration": 30, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l3-2", "title": "Usability Testing Methods", "duration": 25, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l3-3", "title": "Accessibility (a11y)", "duration": 20, "type": "reading" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c105",
+    "title": "Data Science with Pandas and NumPy",
+    "description": "Learn to manipulate, analyze, and visualize data in Python using the powerful Pandas and NumPy libraries.",
+    "category": "Data Science",
+    "difficulty": "Intermediate",
+    "instructor": "Michael Brown",
+    "thumbnail": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzNjA3fDB8MXxzZWFyY2h8Mnx8ZGF0YSUyMHZpc3VhbGl6YXRpb258ZW58MHx8fHwxNzE5MjY1NDkyfDA&ixlib=rb-4.0.3&q=80&w=400",
+    "modules": [
+      {
+        "moduleId": "m1",
+        "title": "Module 1: NumPy Arrays",
+        "lessons": [
+          { "lessonId": "l1-1", "title": "Introduction to NumPy", "duration": 15, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l1-2", "title": "Array Creation and Indexing", "duration": 20, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l1-3", "title": "Vectorized Operations", "duration": 25, "type": "reading" },
+          { "lessonId": "l1-4", "title": "Broadcasting", "duration": 20, "type": "video", "videoId": "jGwO_UgTS7I" }
+        ]
+      },
+      {
+        "moduleId": "m2",
+        "title": "Module 2: Pandas DataFrames",
+        "lessons": [
+          { "lessonId": "l2-1", "title": "Series and DataFrames", "duration": 20, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l2-2", "title": "Loading Data (CSV, Excel, SQL)", "duration": 25, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l2-3", "title": "Indexing and Selecting (loc, iloc)", "duration": 30, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l2-4", "title": "Handling Missing Data", "duration": 20, "type": "reading" }
+        ]
+      },
+      {
+        "moduleId": "m3",
+        "title": "Module 3: Data Analysis",
+        "lessons": [
+          { "lessonId": "l3-1", "title": "GroupBy Operations", "duration": 30, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l3-2", "title": "Merging, Joining, and Concatenating", "duration": 35, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l3-3", "title": "Time Series Analysis", "duration": 25, "type": "reading" },
+          { "lessonId": "l3-4", "title": "Introduction to Matplotlib", "duration": 20, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l3-5", "title": "Project: Analyze Sales Data", "duration": 60, "type": "project" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c106",
+    "title": "Flutter & Dart: Building Cross-Platform Apps",
+    "description": "Build beautiful, natively compiled applications for mobile, web, and desktop from a single codebase.",
+    "category": "Development",
+    "difficulty": "Intermediate",
+    "instructor": "David Kim",
+    "thumbnail": "https://images.unsplash.com/photo-1607706189992-e5f6e6ecb16c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzNjA3fDB8MXxzZWFyY2h8Mnx8Zmx1dHRlcnxlbnwwfHx8fDE3MTkyNjU1MTN8MA&ixlib=rb-4.0.3&q=80&w=400",
+    "modules": [
+      {
+        "moduleId": "m1",
+        "title": "Module 1: Dart Fundamentals",
+        "lessons": [
+          { "lessonId": "l1-1", "title": "Intro to Dart", "duration": 15, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l1-2", "title": "Variables, Types, and Functions", "duration": 20, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l1-3", "title": "Control Flow and Classes", "duration": 25, "type": "reading" }
+        ]
+      },
+      {
+        "moduleId": "m2",
+        "title": "Module 2: Flutter Basics",
+        "lessons": [
+          { "lessonId": "l2-1", "title": "What are Widgets?", "duration": 20, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l2-2", "title": "Stateless vs. Stateful Widgets", "duration": 30, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l2-3", "title": "Layouts (Rows, Columns, Stacks)", "duration": 35, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l2-4", "title": "Project: Build a Profile Card", "duration": 45, "type": "project" }
+        ]
+      },
+      {
+        "moduleId": "m3",
+        "title": "Module 3: Navigation and State",
+        "lessons": [
+          { "lessonId": "l3-1", "title": "Navigation and Routing", "duration": 30, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l3-2", "title": "Simple State Management (Provider)", "duration": 35, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l3-3", "title": "Fetching Data from an API", "duration": 30, "type": "reading" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c107",
+    "title": "Digital Marketing Essentials",
+    "description": "Learn SEO, SEM, content marketing, and social media strategy to grow an online presence.",
+    "category": "Marketing",
+    "difficulty": "Beginner",
+    "instructor": "Amanda Chen",
+    "thumbnail": "https://images.unsplash.com/photo-1557862921-3e16092bb3f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzNjA3fDB8MXxzZWFyY2h8NHx8ZGlnaXRhbCUyMG1hcmtldGluZ3xlbnwwfHx8fDE3MTkyNjU1Mzh8MA&ixlib=rb-4.0.3&q=80&w=400",
+    "modules": [
+      {
+        "moduleId": "m1",
+        "title": "Module 1: Foundations",
+        "lessons": [
+          { "lessonId": "l1-1", "title": "The Marketing Funnel", "duration": 20, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l1-2", "title": "Setting Goals and KPIs", "duration": 20, "type": "reading" }
+        ]
+      },
+      {
+        "moduleId": "m2",
+        "title": "Module 2: Acquiring Traffic",
+        "lessons": [
+          { "lessonId": "l2-1", "title": "SEO Fundamentals", "duration": 30, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l2-2", "title": "Intro to Google Ads (SEM)", "duration": 35, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l2-3", "title": "Social Media Marketing", "duration": 30, "type": "reading" }
+        ]
+      },
+      {
+        "moduleId": "m3",
+        "title": "Module 3: Conversion & Retention",
+        "lessons": [
+          { "lessonId": "l3-1", "title": "Content Marketing", "duration": 25, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l3-2", "title": "Email Marketing", "duration": 25, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l3-3", "title": "Analytics with Google Analytics", "duration": 30, "type": "video", "videoId": "jGwO_UgTS7I" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c108",
+    "title": "SQL for Data Analysis",
+    "description": "Master SQL from basic queries to advanced window functions. Analyze data and extract insights from databases.",
+    "category": "Data Science",
+    "difficulty": "Beginner",
+    "instructor": "Michael Brown",
+    "thumbnail": "https://images.unsplash.com/photo-1529078155058-5d716f45d60c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzNjA3fDB8MXxzZWFyY2h8Nnx8c3FsfGVufDB8fHx8MTcxOTI2NTU1NXww&ixlib=rb-4.0.3&q=80&w=400",
+    "modules": [
+      {
+        "moduleId": "m1",
+        "title": "Module 1: SQL Basics",
+        "lessons": [
+          { "lessonId": "l1-1", "title": "What is a Relational Database?", "duration": 15, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l1-2", "title": "SELECT and WHERE", "duration": 20, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l1-3", "title": "Aggregate Functions (COUNT, SUM, AVG)", "duration": 25, "type": "reading" },
+          { "lessonId": "l1-4", "title": "GROUP BY", "duration": 20, "type": "video", "videoId": "jGwO_UgTS7I" }
+        ]
+      },
+      {
+        "moduleId": "m2",
+        "title": "Module 2: Joining Tables",
+        "lessons": [
+          { "lessonId": "l2-1", "title": "Primary and Foreign Keys", "duration": 15, "type": "reading" },
+          { "lessonId": "l2-2", "title": "INNER JOIN", "duration": 25, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l2-3", "title": "LEFT/RIGHT/FULL JOINs", "duration": 30, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l2-4", "title": "UNION", "duration": 15, "type": "video", "videoId": "jGwO_UgTS7I" }
+        ]
+      },
+      {
+        "moduleId": "m3",
+        "title": "Module 3: Advanced SQL",
+        "lessons": [
+          { "lessonId": "l3-1", "title": "Subqueries", "duration": 30, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l3-2", "title": "Common Table Expressions (CTEs)", "duration": 30, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l3-3", "title": "Window Functions (RANK, DENSE_RANK)", "duration": 35, "type": "reading" },
+          { "lessonId": "l3-4", "title": "Project: Analyze E-commerce Data", "duration": 60, "type": "project" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c109",
+    "title": "C Programming for Beginners",
+    "description": "Learn the fundamentals of C, one of the most powerful and widely-used programming languages.",
+    "category": "Data Science",
+    "difficulty": "Beginner",
+    "instructor": "Dennis Ritchie (Legacy)",
+    "thumbnail": "https://images.unsplash.com/photo-1526498460520-4c246339d120?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzNjA3fDB8MXxzZWFyY2h8M3x8YyUyMHByb2dyYW1taW5nfGVufDB8fHx8MTcxOTI2NTU3OHww&ixlib=rb-4.0.3&q=80&w=400",
+    "modules": [
+      {
+        "moduleId": "m1",
+        "title": "Module 1: Introduction to C",
+        "lessons": [
+          { "lessonId": "l1-1", "title": "What is C? History and Features", "duration": 15, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l1-2", "title": "Setting up GCC and VS Code", "duration": 20, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l1-3", "title": "Your First C Program (Hello, World!)", "duration": 15, "type": "project" },
+          { "lessonId": "l1-4", "title": "Variables and Data Types", "duration": 20, "type": "reading" },
+          { "lessonId": "l1-5", "title": "Constants", "duration": 10, "type": "video", "videoId": "jGwO_UgTS7I" }
+        ]
+      },
+      {
+        "moduleId": "m2",
+        "title": "Module 2: Operators and Control Flow",
+        "lessons": [
+          { "lessonId": "l2-1", "title": "Arithmetic and Relational Operators", "duration": 15, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l2-2", "title": "Logical and Bitwise Operators", "duration": 20, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l2-3", "title": "If, Else, and Else If", "duration": 20, "type": "reading" },
+          { "lessonId": "l2-4", "title": "Switch Statement", "duration": 15, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l2-5", "title": "Loops (While, Do-While, For)", "duration": 25, "type": "video", "videoId": "jGwO_UgTS7I" }
+        ]
+      },
+      {
+        "moduleId": "m3",
+        "title": "Module 3: Functions and Pointers",
+        "lessons": [
+          { "lessonId": "l3-1", "title": "Introduction to Functions", "duration": 20, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l3-2", "title": "Function Prototypes and Definition", "duration": 15, "type": "reading" },
+          { "lessonId": "l3-3", "title": "What is a Pointer?", "duration": 25, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l3-4", "title": "Using Pointers", "duration": 30, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l3-5", "title": "Pointers and Functions", "duration": 20, "type": "video", "videoId": "jGwO_UgTS7I" }
+        ]
+      },
+      {
+        "moduleId": "m4",
+        "title": "Module 4: Arrays and Strings",
+        "lessons": [
+          { "lessonId": "l4-1", "title": "Single-Dimensional Arrays", "duration": 20, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l4-2", "title": "Multi-Dimensional Arrays", "duration": 20, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l4-3", "title": "Introduction to C Strings", "duration": 15, "type": "reading" },
+          { "lessonId": "l4-4", "title": "String Manipulation Functions", "duration": 25, "type": "video", "videoId": "jGwO_UgTS7I" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c110",
+    "title": "Introduction to Machine Learning",
+    "description": "A beginner-friendly introduction to the core concepts of Machine Learning, from models to LLMs.",
+    "category": "Data Science",
+    "difficulty": "Beginner",
+    "instructor": "Andrew Ng & Staff",
+    "thumbnail": "https://images.unsplash.com/photo-1593720213428-28a5b9e94613?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzNjA3fDB8MXxzZWFyY2h8Mnx8bWFjaGluZSUyMGxlYXJuaW5nfGVufDB8fHx8MTcxOTI2NTU5OXww&ixlib=rb-4.0.3&q=80&w=400",
+    "modules": [
+      {
+        "moduleId": "m1",
+        "title": "Module 1: ML Fundamentals",
+        "lessons": [
+          { "lessonId": "l1-1", "title": "Lecture 1: Introduction to ML", "duration": 78, "type": "video", "videoId": "jGwO_UgTS7I" },
+          { "lessonId": "l1-2", "title": "What is Machine Learning?", "duration": 3, "type": "video", "videoId": "6mSx_KJxcHI" },
+          { "lessonId": "l1-3", "title": "Linear vs. Logistic Regression", "duration": 26, "type": "video", "videoId": "rnEEHT9-c5I" }
+        ]
+      },
+      {
+        "moduleId": "m2",
+        "title": "Module 2: Modern Models",
+        "lessons": [
+          { "lessonId": "l2-1", "title": "Building Large Language Models (LLMs)", "duration": 78, "type": "video", "videoId": "9vM4p9NN0Ts" },
+          { "lessonId": "l2-2", "title": "Reading: The Transformer", "duration": 30, "type": "reading" }
+        ]
+      }
+    ]
+  }
+]

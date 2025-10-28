@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RV E-Learning Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo">
+            <i class="fas fa-graduation-cap"></i>
+            <h1>RV E-Learning</h1>
+        </div>
+        
+        <nav class="main-nav">
+            <ul>
+                <li>
+                    <a href="#" class="nav-link active" data-view-target="dashboard-view">
+                        <i class="fas fa-th-large"></i> My Dashboard
+                    </a>
+                </li>
+                <li>
+                    <a href="#" class="nav-link" data-view-target="discover-view">
+                        <i class="fas fa-search"></i> Discover Courses
+                    </a>
+                </li>
+                <li>
+                    <a href="#" class="nav-link" data-view-target="profile-view">
+                        <img src="https://i.pravatar.cc/40" alt="User Avatar" class="nav-avatar">
+                        Profile
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <div id="dashboard-view" class="main-view">
+            <section class="dashboard-controls">
+                <div class="search-container">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="search-bar" placeholder="Search your enrolled courses...">
+                </div>
+                <div class="filter-container">
+                    <select id="filter-category">
+                        <option value="all">All Categories</option>
+                        <option value="Development">Development</option>
+                        <option value="Design">Design</option>
+                        <option value="Data Science">Data Science</option>
+                        <option value="Marketing">Marketing</option>
+                    </select>
+                    <select id="filter-difficulty">
+                        <option value="all">All Difficulties</option>
+                        <option value="Beginner">Beginner</option>
+                        <option value="Intermediate">Intermediate</option>
+                        <option value="Advanced">Advanced</option>
+                    </select>
+                    
+                    <button id="discover-all-btn" class="discover-all-button">
+                        <i class="fas fa-search-plus"></i> Show All Courses
+                    </button>
+                    </div>
+            </section>
+
+            <section class="analytics-summary" id="analytics-summary">
+                <div class="analytics-card">
+                    <i class="fas fa-check-circle icon-completed"></i>
+                    <div class="analytics-info">
+                        <span class="analytics-value" id="analytics-completed">0</span>
+                        <span class="analytics-label">Courses Completed</span>
+                    </div>
+                </div>
+                <div class="analytics-card">
+                    <i class="fas fa-tasks icon-progress"></i>
+                    <div class="analytics-info">
+                        <span class="analytics-value" id="analytics-in-progress">0</span>
+                        <span class="analytics-label">Courses in Progress</span>
+                    </div>
+                </div>
+                <div class="analytics-card">
+                    <i class="fas fa-clock icon-hours"></i>
+                    <div class="analytics-info">
+                        <span class="analytics-value" id="analytics-total-hours">0h 0m</span>
+                        <span class="analytics-label">Total Time Spent</span>
+                    </div>
+                </div>
+            </section>
+
+            <h2>My Enrolled Courses</h2>
+            <section class="course-grid" id="course-grid">
+                <div class="loader"></div>
+            </section>
+        </div>
+
+        <div id="discover-view" class="main-view hidden">
+            <h2>Discover New Courses</h2>
+            <p>Enroll in new courses to start your learning journey.</p>
+            
+            <section class="dashboard-controls">
+                <div class="search-container">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="discover-search-bar" placeholder="Search all courses...">
+                </div>
+            </section>
+
+            <section class="course-grid" id="discover-grid">
+                </section>
+        </div>
+
+        <div id="profile-view" class="main-view hidden">
+            <div class="profile-card">
+                <img src="https://i.pravatar.cc/100" alt="User Avatar" class="profile-avatar-large">
+                <h2 class="profile-name" id="profile-name">Demo User</h2>
+                <p class="profile-email" id="profile-email">user@email.com</p>
+                
+                <h3>Your Statistics</h3>
+                <div class="profile-stats">
+                    <div class="stat-item">
+                        <span class="stat-value" id="profile-stats-completed">0</span>
+                        <span class="stat-label">Completed</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value" id="profile-stats-inprogress">0</span>
+                        <span class="stat-label">In Progress</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value" id="profile-stats-hours">0h 0m</span>
+                        <span class="stat-label">Time Spent</span>
+                    </div>
+                </div>
+
+                <h3>My Certificates</h3>
+                <ul class="certificate-list" id="profile-certificate-list">
+                    </ul>
+                <p id="no-certificates-msg" class="hidden">You have not earned any certificates yet.</p>
+                <button class="logout-button" id="logout-button">
+                    <i class="fas fa-sign-out-alt"></i> Logout
+                </button>
+            </div>
+        </div>
+
+
+        <div id="course-details-view" class="hidden">
+            <button class="back-button" id="back-to-dashboard">
+                <i class="fas fa-arrow-left"></i> Back to Dashboard
+            </button>
+            
+            <div class="details-header">
+                <h2 id="details-title">Course Title</h2>
+                <div class="details-meta">
+                    <span id="details-instructor"></span>
+                    <span class="badge" id="details-category"></span>
+                    <span class="badge" id="details-difficulty"></span>
+                </div>
+            </div>
+
+            <p id="details-description">Course description will go here.</p>
+
+            <div class="progress-and-certificate">
+                <div class="progress-container">
+                    <h3>Overall Progress</h3>
+                    <div class="progress-bar-container large-progress">
+                        <div class="progress-bar" id="details-progress-bar"></div>
+                        <span class="progress-text" id="details-progress-text">0%</span>
+                    </div>
+                </div>
+                <button class="certificate-btn hidden" id="get-certificate-btn">
+                    <i class="fas fa-award"></i> Get Certificate
+                </button>
+            </div>
+
+            <h3>Course Content</h3>
+            <div class="lesson-list-container" id="lesson-list-container">
+                </div>
+        </div>
+
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2025 RV E-Learning Platform. All rights reserved.</p>
+    </footer>
+
+    <div id="certificate-modal" class="modal-overlay hidden">
+        <div class="modal-content">
+            <button class="modal-close-btn" id="modal-close-btn">&times;</button>
+            <div class="certificate">
+                <span class="cert-logo"><i class="fas fa-graduation-cap"></i>RV E-Learning</span>
+                <h1>Certificate of Completion</h1>
+                <p class="cert-subtitle">This certificate is proudly presented to</p>
+                <h2 class="cert-name" id="cert-user-name">Demo User</h2>
+                <p class="cert-body">for successfully completing the course</p>
+                <h3 class="cert-course" id="cert-course-name">Course Title</h3>
+                
+                <button class="certificate-download-btn" id="certificate-download-btn">
+                    <i class="fas fa-download"></i> Download as PDF
+                </button>
+                <div class="cert-footer">
+                    <span class="cert-date" id="cert-date">October 22, 2025</span>
+                    <span class="cert-signature">RV E-Learning Team</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div id="video-modal" class="modal-overlay hidden">
+        <div class="modal-content modal-video">
+            <button class="modal-close-btn" id="video-modal-close-btn">&times;</button>
+            <div class="video-player-container" id="video-player-container">
+                </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
